@@ -115,6 +115,7 @@ Photo by <a href="https://unsplash.com/de/@saj_shafique?utm_source=unsplash&utm_
 - [Kaleem Allah S2 - English & French Subtitles - ATA Animation Studio](https://www.youtube.com/playlist?list=PLEbF07nYAB8Ih4flql8pRe7ign2WIhAIQ) - "The events of " Kaleem Allah " Moussa (Peace be upon him) series revolves around the life of the Prophet Moussa (Peace be upon him) From birth until drowned Pharaoh through the entry of Bani of Israel into Egypt and until they left Egypt and drowned Pharaoh and the miracles that were done by Moses peace be upon him. The Series consists of thirty episodes and the duration of each episode twenty minutes." `YouTube Playlist`.
 - [Omar TV Show](https://www.youtube.com/watch?v=poiBVJOvNzo&list=PLIvrRN8Vhjt3xg1efr8HKYMdrtC7Uy9sc) - Great way to get a sense of Islam `TV Series`.
 - [Paradigms of Leadership – Abdal Hakim Murad](https://www.youtube.com/playlist?list=PL5pbB3tC5zucaIlc9Fl1xkQNfEFQPp6NS) - A YouTube playlist `YouTube Playlist`.
+- [Qadir](https://qadir.com) - North America Muslim directory with masjid iqamah and Jumu'ah times, halal restaurants, Ramadan 2027 timetables, Hijri date converter, zakat calculator, Quran and du'as. `Website`.
 - [QuranReflect](https://quranreflect.com/) - Connecting with the Quran through other means `Website`.
 - [SalahTable](https://salahtable.com/) - City prayer-time tables with Hanafi and Shafi asr times, calculation methodology, and downloadable data `Web-App`.
 - [SeekersGuidance](https://www.youtube.com/@seekersguidanceorg/videos) - `YouTube Channel`.
