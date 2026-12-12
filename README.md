@@ -109,6 +109,7 @@ Photo by <a href="https://unsplash.com/de/@saj_shafique?utm_source=unsplash&utm_
 - [Blogging Theology](https://www.youtube.com/@BloggingTheology/videos) - A channel discussing comparative religion by Paul Williams `YouTube Channel`.
 - [EmanChannelTV](https://www.youtube.com/c/EmanChannelTV/search) - `YouTube Channel`.
 - [Green Lane Masjid YouTube Channel](https://www.youtube.com/c/greenlanemasjid/search) - `YouTube Channel`.
+- [HilalDesk](https://hilaldesk.com/) - Free Zakat and Nisab calculator, Hijri date converter and prayer times, with calculations run locally in the browser and the method shown for each result. `Web-App`.
 - [How to Pray? Step by Step Guide to Prayer | Mohammad AlNaqwi](https://www.youtube.com/watch?v=zalLv2NY98k) - `YouTube Video`.
 - [International Open University (IOU)](https://www.islamiconlineuniversity.com/) - Free Islamic courses and degree programs from an established online university. `Website`.
 - [IslamicFinder](https://www.islamicfinder.org/) - Prayer times, Qibla finder, zakat calculator, Hijri calendar, and a global mosque database. `Website`.
