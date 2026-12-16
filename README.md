@@ -96,6 +96,7 @@ Photo by <a href="https://unsplash.com/de/@saj_shafique?utm_source=unsplash&utm_
 - [Shaykh Hamza Yusuf – Imam Nawawi's 40 Hadith](https://www.youtube.com/watch?v=5GFUBUZ5GpA) - A YouTube video `YouTube Video`.
 - [Shifa - Al-Qadi Iyyad](https://archive.org/details/BabaTheProphetMuhammadsPrayerDescribedPbuhpdf/Hanken%20-%20Shifa-by-Qadi-Iyadpdf/mode/2up) - A book `Book`.
 - [sunnah.com](https://sunnah.com/) - Incredible resource for hadith `Website`.
+- [Takhrij](https://codercor.github.io/takhrij/) - Offline open-source Quran and classical Arabic hadith citation verifier and lookup tool. `Website`.
 - [The Role of Sunnah and Classical Scholarship - Dr. Jonathan Brown](https://www.youtube.com/watch?v=FC6GK5ZroxM) - A YouTube video `YouTube Video`.
 - [Ulum al-Hadith 2018 - Taimiyyah Zubair](https://www.farhathashmi.com/english-section/ulum-al-hadith-2018-english/) - An audio resource `Audio`.
 - [Verifying and Understanding Hadith - Dr. Jonathan Brown](https://www.youtube.com/watch?v=heitI0S9BCo) - A YouTube video `YouTube Video`.
