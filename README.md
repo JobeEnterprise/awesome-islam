@@ -103,7 +103,8 @@ Photo by <a href="https://unsplash.com/de/@saj_shafique?utm_source=unsplash&utm_
 ## General Resources
 - [ATA Animation Studio](https://www.youtube.com/@ATAAnimationStudio/playlists) :star2: - Egyptian animation studio, with a lot of movies/shows about the Prophets life ﷺ , Moses A.S, Eisa A.S, Ibrahim A.S, and much more about other aspects `YouTube Channel`.
 - [Australian Islamic Library](https://www.australianislamiclibrary.org/history.html) - Great resource for a lot of things `Book` `Media`.
-- [BayyinahTV](https://dream.bayyinahtv.com/) :star2: - If you are sort of trying to Quran on a daily basis, this can be a great place to connect with Quran for learning Arabic Grammar which will eventually open more doors of contemplation! ($112/year or free 1 year student membership, just reach out to them) `Video` `Audio`.
+- [AzkarBook](https://azkarbook.com/en) - Free morning and evening adhkar with counters, selected duas, and the Quran in Uthmani script, in Arabic and English with no sign-up. `Website`.
+  - [BayyinahTV](https://dream.bayyinahtv.com/) :star2: - If you are sort of trying to Quran on a daily basis, this can be a great place to connect with Quran for learning Arabic Grammar which will eventually open more doors of contemplation! ($112/year or free 1 year student membership, just reach out to them) `Video` `Audio`.
 - [BetterMuslim](https://bettermuslim.net/) - Free Islamic habit tracker with prayer times, Qibla, the full mushaf offline, adhkar, and a Fajr alarm. No ads, no subscription `iOS` `Android`.
 - [Black & Noble - A Study of Important Black Figures in Islam - ILF Texas All Rights Reserved](https://www.youtube.com/watch?v=QLJFUiXEurU) - A YouTube video `YouTube Video`.
 - [Blogging Theology](https://www.youtube.com/@BloggingTheology/videos) - A channel discussing comparative religion by Paul Williams `YouTube Channel`.
