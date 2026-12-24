@@ -41,6 +41,7 @@ Photo by <a href="https://unsplash.com/de/@saj_shafique?utm_source=unsplash&utm_
 - [Quran.org](https://quran.org/) - Free Quran apps and digital resources, including reading, listening, and study tools `Website`.
 - [Quranic.](https://www.getquranic.com/) - Quranic teaches the language of the Quran in a fun & interactive way `iOS` `Android`.
 - [Quranwbw](https://quranwbw.com/) - Clean easy to use web-app with all the word by word translation, translations, and more `Web-app`.
+- [REALDEEN.COM](https://www.realdeen.com/) - Free Quran reader with all 114 Surahs in Indo-Pak Arabic script, Roman English, English and Roman Urdu translation, Ayah-by-Ayah recitation, and Tafhim-ul-Quran commentary. `Website`
 - [Translation Comparer, Quranic Arabic Corpus](https://corpus.quran.com/translation.jsp?chapter=2&verse=31) - Shows you seven parallel most popular translations to compare `Website`.
 - [UmmeSaad](https://ummesaad.org) - Free Quran reader with Arabic text, Kanz-ul-Iman Urdu translation, English translation, 13+ languages, audio recitation, prayer times, and Qibla direction `Web-App` `Android`.
 
