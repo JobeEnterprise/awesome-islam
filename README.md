@@ -29,6 +29,7 @@ Photo by <a href="https://unsplash.com/de/@saj_shafique?utm_source=unsplash&utm_
 
 ## Quran
 - [Al Quran (Tafsir & by Word)](https://gtaf.org/apps/quran/) - Quran app with Word by Word Translation, translations & tafsirs, and colour-coded tajweed, audio, corpus, khitmah planner `iOS` `Android`.
+- [AyahTV](https://ayahtv.com) - Free online Quran video maker: upload your own recitation or pick a reciter, and it finds the ayahs and times the Arabic text and a published translation to each word. Also a library of more than 100,000 recitation recordings `Web-App`.
 - [Connect with the Qur'an: A Practical Workshop on How to Read and Memorize](https://www.youtube.com/watch?v=BKdYbwxKndU) - `YouTube Video`.
 - [English Only Saheeh International Quran Translation](https://archive.org/details/QuranEngOnlySahihIntlQuranProject.org/mode/2up) - English Translation of the Holy Quran with Surah Introductions and Appendices `Book`.
 - [Fahm al Qur'an Taught by Sr Taimiyyah Zubair](https://www.youtube.com/watch?v=dBCUsU71cIs&list=PL5YuxmQcBQgIBv1wi9ISZA1lAVMbOY7g3&t=1025s) - If you have no clue about Arabic and want to go through Quran with a scholar to see what is it about. This is completely in English. Ustadaha Taimiyyah does great job summarizing in a easier way for someone who has never studied Quran with an scholar `YouTube Playlist`.
