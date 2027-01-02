@@ -105,6 +105,7 @@ Photo by <a href="https://unsplash.com/de/@saj_shafique?utm_source=unsplash&utm_
 - [Australian Islamic Library](https://www.australianislamiclibrary.org/history.html) - Great resource for a lot of things `Book` `Media`.
 - [BayyinahTV](https://dream.bayyinahtv.com/) :star2: - If you are sort of trying to Quran on a daily basis, this can be a great place to connect with Quran for learning Arabic Grammar which will eventually open more doors of contemplation! ($112/year or free 1 year student membership, just reach out to them) `Video` `Audio`.
 - [BetterMuslim](https://bettermuslim.net/) - Free Islamic habit tracker with prayer times, Qibla, the full mushaf offline, adhkar, and a Fajr alarm. No ads, no subscription `iOS` `Android`.
+- - [CalcDeen](https://calcdeen.com) - Free zakat, nisab and Ramadan calculators, Hijri dates, prayer times and 1,000 Muslim baby names. `Website`.
 - [Black & Noble - A Study of Important Black Figures in Islam - ILF Texas All Rights Reserved](https://www.youtube.com/watch?v=QLJFUiXEurU) - A YouTube video `YouTube Video`.
 - [Blogging Theology](https://www.youtube.com/@BloggingTheology/videos) - A channel discussing comparative religion by Paul Williams `YouTube Channel`.
 - [EmanChannelTV](https://www.youtube.com/c/EmanChannelTV/search) - `YouTube Channel`.
